@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Oráculo del Programador 😂</title>
+    <style>
+        body{
+            text-align: center;
+            font-family: Arial;
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+        h2{
+            margin-top: 30px;
+        }
+        button{
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            background: #22c55e;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        button:hover{
+            background: #16a34a;
+        }
+        #resultado{
+            margin-top: 20px;
+            font-size: 18px;
+            color: #38bdf8;
+            font-weight: bold;
+        }
+        .code{
+            background: #1e293b;
+            padding: 10px;
+            border-radius: 10px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>💻 Oráculo del Programador</h2>
+<p>Haz clic y descubre tu destino en programación 😅</p>
+
+<button onclick="generar()">Ejecutar código 🚀</button>
+
+<div class="code">
+    <p id="resultado"></p>
+</div>
+
+<script>
+function generar() {
+    let opciones = [
+        "Error 404: tu lógica no fue encontrada 😂",
+        "Compila… pero no hace nada 😐",
+        "Funciona… no lo toques 😳",
+        "Faltó un punto y coma 😭",
+        "Stack Overflow será tu mejor amigo 🤝",
+        "Tu código funciona... solo en tu computadora 😅",
+        "La profe: '¿y esto qué hace?' 😈",
+        "Se arregló solo... magia negra 🧙‍♂️",
+        "99 bugs en el código... arreglas uno y salen 100 😆",
+        "Console.log('ya no sé qué hago'); 😵"
+    ];
+
+    let random = Math.floor(Math.random() * opciones.length);
+    document.getElementById("resultado").innerText = opciones[random];
+}
+</script>
+
+</body>
+</html>
